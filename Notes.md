@@ -21,4 +21,4 @@ Putting both together you will see zillions of commit points which nearly do not
 
 Welcome to the brave new world.
 
-BTW, if you wonder what other things I do, I operate http://i2p.to/ which is an inProxy into the [I2P](http://en.wikipedia.org/wiki/I2P) network.  Eventually the code (merely an ugly bunch of scripts) of this service will show up here in a different Repository, when I find the time and when I have found out how you can bundle togehter 5 directiories which are spread all over a single server into one single GIT repository ;)  (Currently it's in my CVS, and CVS serves this purpose very well.)
+BTW, if you wonder what other things I do, I operate http://i2p.to/ which is an inProxy into the [I2P](http://en.wikipedia.org/wiki/I2P) network.  Eventually the code (merely an ugly bunch of scripts) of this service will show up here in a different Repository, when I find the time and when I have found out how you can bundle togehter 5 directiories which are spread all over a single server on different filesystems into one single GIT repository ;)  (Currently it's in my CVS, and CVS serves this purpose very well.)
