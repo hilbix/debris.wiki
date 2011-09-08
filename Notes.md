@@ -15,7 +15,6 @@ If you wonder why the network graph looks a bit weird:
 * GIT has a fairly good cryptographical background, that is, nobody, not even GitHub, has a way to change something which goes unnoticed.  That's the key feature why I started to use GIT and GitHub now.  Both together is better than anything I can do myself and it gets me rid from signing everything.  So it saves time and effort.  That's why.
 
 But because old habbits die slowly it probably will take some years until I will drop my habbit to commit single files.
-
 Also in a project like DebRIS it is common to edit one file, push it, fetch it from somewhere else, and test it on a different platform.
 
 Putting both together you will see zillions of commit points which nearly do nothing.
