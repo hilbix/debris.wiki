@@ -8,7 +8,7 @@ If you wonder why the network graph looks a bit weird:
 
 * However I needed some easy way to synchronize sources on different machines.  I love to be logged into zillions of machines and usually edit everywhere in parallel.  CVS helps, but keeping a CVS server secure means to hide it from public (as it has no cryptographical background to track tampered archives), this means, I do not always have a link to it.
 
-* What I do usually are things which can be seen by others.  I do not publish it because it is more difficult to do, as usually everything is in some unclean state, too unclean to share it.  To more easily access all my tools on my servers I created my distribution site http://www.scylla-charybdis.com/, mainly for my own purpose.  As it is on a public server I decided to add signatures to each newer archive, mainly to detect if some code was not originated by me.
+* What I do usually are things which can be seen by others.  I do not publish it because it is more difficult to do, as usually everything is in some unclean state, too unclean to share it.  To more easily deploy all my own tools to my servers I created my very own distribution site http://www.scylla-charybdis.com/, mainly for my own purpose, really.  As it is on a public server I decided to add signatures to each newer archive, mainly to detect if some code was not originated by me.
 
 * However here comes GitHub.  The major hurdle in using GitHub is start to use GIT.  However I hope to be able to migrate my personal local CVS server slowly to GIT, which probably means that everything will end up on GitHub.
 
