@@ -17,7 +17,7 @@ If you wonder why the network graph looks a bit weird:
 But because old habbits die slowly it probably will take some years until I will drop my habbit to commit single files.
 Also in a project like DebRIS it is common to edit one file, push it, fetch it from somewhere else, and test it on a different platform.
 
-Putting both together you will see zillions of commit points which nearly do nothing.
+Putting both together you will see zillions of commit points which nearly do nothing and several junctions which obviously do not serve any purpose than raising the noise level (probably because they do not have any purpose besides me editing here and there in parallel in some chaotic way).
 
 Welcome to the brave new world.
 
