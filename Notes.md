@@ -21,3 +21,5 @@ Also in a project like DebRIS it is common to edit one file, push it, fetch it f
 Putting both together you will see zillions of commit points which nearly do nothing.
 
 Welcome to the brave new world.
+
+BTW, if you wonder what other things I do, I operate http://i2p.to/ one inProxy into the [I2P](http://en.wikipedia.org/wiki/I2P) network.
