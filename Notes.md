@@ -1,6 +1,6 @@
-Welcome.
+DebRIS currently is not in a working state.
 
-DebRIS currently is not in a working state.  The network graph certainly will look a bit weird:
+If you wonder why the network graph looks a bit weird:
 
 * I am a CVS veteran.  Before CVS was available I used SCCS.  So I am used to VCS at directory and file level and traditionally avoided branching at all cost.  This is how I treat GIT currently, and well, it works, too, but looks a bit weird.
 
