@@ -1,1 +1,1 @@
-Welcome to the debris wiki!
+[DebRIS](DebRIS)
