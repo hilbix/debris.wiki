@@ -34,4 +34,4 @@ That's quite normal.  And it even gets worse.
 
 Hence, I need someting reliable.  Which still works when everything else breaks.
 
-This is why I need DebRIS.  And now you also know, why it got this name from.
+This is why I need DebRIS.  And now you also know, why it got this name.
